@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Janala</title>
+    <link rel="shortcut icon" href="assets/logo.png" type="image/x-icon">
+    <!-- tailwind css -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            font-family: "Poppins", sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .font-bangla {
+            font-family: "Hind Siliguri", sans-serif;
+        }
+        .active{
+            background: #422AD5;
+            color: white;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <header class="w-full bg-[#BADEFF26] border-b-2 border-gray-300">
+        <div class="w-11/12 mx-auto py-7 flex justify-between items-center">
+
+            <div class="flex gap-2 items-center">
+                <span class="font-bold text-2xl">English</span>
+                <img src="assets/logo.png" alt="">
+                <span class="text-2xl font-bangla">জানালা</span>
+            </div>
+            <div class="flex gap-3">
+                <a class="text-[#422AD5] font-bold border-2 border-[#422AD5] py-1 px-2 rounded-sm" href="#faq"><i
+                        class="fa-solid fa-circle-question"></i> FAQ</a>
+                <a class="text-[#422AD5] font-bold border-2 border-[#422AD5] py-1 px-2 rounded-sm" href="#learn"><i
+                        class="fa-solid fa-book-open"></i> Learn</a>
+                <a class="text-[#422AD5] font-bold border-2 border-[#422AD5] py-1 px-2 rounded-sm" href=""><i
+                        class="fa-solid fa-arrow-right-from-bracket"></i> Log Out</a>
+            </div>
+        </div>
+    </header>
+    <section class="w-11/12 mx-auto py-7 flex gap-10 justify-between items-center">
+        <div class="left-content flex-1 space-y-4">
+            <h1 class="font-bold text-6xl"><span class="text-[#00BCFF]">English</span> is Easy!!</h1>
+            <p class="font-semibold font-bangla text-gray-600">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি
+                নতুন হন অথবা আপনার দক্ষতা বাড়াতে চান, আমাদের
+                Interactive Lessons আপনাকে নিয়ে যাবে অন্য একটি Level এ</p>
+            <form action="" class="flex flex-col gap-4">
+                <input class="border-2 border-gray-300 py-3 px-3 rounded-sm focus:outline-none focus:border-blue-500"
+                    type="text" placeholder="Enter Your Name">
+                <input class="border-2 border-gray-300 py-3 px-3 rounded-sm focus:outline-none focus:border-blue-500"
+                    type="password" placeholder="******************">
+                <input
+                    class="bg-[#422AD5] text-white py-3 px-3 rounded-sm cursor-pointer hover:bg-blue-700 transition-colors font-bold"
+                    type="submit" value="Get Started">
+            </form>
+        </div>
+
+        <div class="right-content">
+            <img src="assets/hero-student.png" alt="">
+        </div>
+    </section>
+    <section id="learn" class="w-11/12 mx-auto py-7 space-y-8">
+        <h1 class="font-bold text-5xl text-center"><span class="text-[#00BCFF]">Let's</span> Learn Vocabularies</h1>
+        <div id="learnLevels" class="flex flex-wrap gap-6 items-center justify-center">
+        </div>
+        <div class="search flex items-center justify-center gap-5">
+                <input id="search_word" class="border-2 border-gray-300 py-3 px-3 rounded-sm focus:outline-none focus:border-blue-500"
+                    type="text" placeholder="Enter Your Word">
+                <input
+                    id="search_submit" class="bg-[#422AD5] text-white py-3 px-3 rounded-sm cursor-pointer hover:bg-blue-700 transition-colors font-bold"
+                    type="submit" value="Search word">
+        </div>
+        <div id="levelWords" class="grid grid-cols-3 bg-[#F8F8F8] rounded-3xl">
+            <div class="col-span-3 p-18 text-center rounded-xl space-y-6 ">
+                <i class="text-6xl fa-solid fa-book-open"></i>
+                <p class="font-semibold font-bangla text-gray-500">আপনি এখনো কোন Lesson Select করেন নি।</p>
+                <h1 class="font-bold font-bangla text-3xl text-gray-700">একটি Lesson Select করুন।</h1>
+            </div>
+        </div>
+    </section>
+    <section id="faq" class="w-11/12 mx-auto py-7 space-y-6">
+        <h1 class="font-bold text-5xl text-center my-20"><span class="text-[#00BCFF]">Frequently</span> Asked Questions
+        </h1>
+        <div class="bg-[#F8F8F8] p-5 rounded-xl flex justify-between">
+            <p>1. How can I start learning English on this website?</p>
+            <i class="fa-solid fa-plus"></i>
+        </div>
+        <div class="bg-[#F8F8F8] p-5 rounded-xl flex justify-between">
+            <p>3. Is this website free to use?</p>
+            <i class="fa-solid fa-plus"></i>
+        </div>
+        <div class="bg-[#F8F8F8] p-5 rounded-xl flex justify-between">
+            <p>3. Do I need to create an account?</p>
+            <i class="fa-solid fa-plus"></i>
+        </div>
+        <div class="bg-[#F8F8F8] p-5 rounded-xl flex justify-between">
+            <p>4. How can I build my English vocabulary?</p>
+            <i class="fa-solid fa-plus"></i>
+        </div>
+        <div class="bg-[#F8F8F8] p-5 rounded-xl flex justify-between">
+            <p>5. Do you offer certificates for completed courses?</p>
+            <i class="fa-solid fa-plus"></i>
+        </div>
+    </section>
+    <section
+        class="w-full bg-[#BADEFF26] mx-auto p-16 flex justify-between items-center border-t-2 border-red-100 mt-30">
+        <div class="left space-y-3">
+            <div class="flex gap-2 items-center">
+                <span class="font-bold text-2xl">English</span>
+                <img src="assets/logo.png" alt="">
+                <span class="text-2xl font-bangla">জানালা</span>
+            </div>
+            <h1>ইংরেজি শিখুন সহজে</h1>
+            <p>Providing ED-Tech Applications since 2025</p>
+        </div>
+        <div class="right">
+            <div>
+                <p class="text-gray-500">FOLLOW US</p>
+                <div class="flex gap-4 mt-5">
+                    <i class="text-3xl fa-brands fa-facebook"></i>
+                    <i class="text-3xl fa-brands fa-youtube"></i>
+                    <i class="text-3xl fa-brands fa-instagram"></i>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="scripts/script.js"></script>
+</body>
+
+</html>
